@@ -1,0 +1,1 @@
+Bine ai venit pe serverul nostru de discord!
